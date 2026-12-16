@@ -1,0 +1,123 @@
+{
+  "date_window": "evergreen",
+  "end_card_line": "Sources in the description",
+  "hashtags": [
+    "Venus",
+    "Space",
+    "Shorts"
+  ],
+  "lines": [
+    {
+      "evidence": "NASA: a Venus day would be 243 Earth days, longer than a Venus year of 225 Earth days.",
+      "kind": "fact",
+      "pill": {
+        "source_ids": [
+          "nasa"
+        ],
+        "text": "243 VS 225 DAYS"
+      },
+      "pose": "main",
+      "source_ids": [
+        "nasa"
+      ],
+      "text": "A day on Venus lasts longer than its year."
+    },
+    {
+      "evidence": "NASA gives the Venus day as 243 Earth days; the Natural History Museum gives the sidereal day length as 243 Earth days.",
+      "kind": "fact",
+      "pill": {
+        "source_ids": [],
+        "text": "ONE SLOW SPIN"
+      },
+      "pose": "think",
+      "source_ids": [
+        "nasa",
+        "nhm"
+      ],
+      "spoken": "One full spin takes [two hundred and forty-three] Earth days.",
+      "text": "One full spin takes 243 Earth days."
+    },
+    {
+      "evidence": "NASA: one trip around the Sun takes only 225 Earth days.",
+      "kind": "fact",
+      "pose": "point",
+      "source_ids": [
+        "nasa"
+      ],
+      "spoken": "One trip around the Sun takes [two hundred and twenty-five] Earth days.",
+      "text": "One trip around the Sun takes 225 Earth days."
+    },
+    {
+      "evidence": "NASA: Venus spins backward compared to Earth.",
+      "kind": "fact",
+      "pose": "main",
+      "source_ids": [
+        "nasa"
+      ],
+      "text": "Venus also spins backward compared with Earth."
+    },
+    {
+      "evidence": "NASA: the Sun would rise in the west and set in the east on Venus.",
+      "kind": "fact",
+      "pose": "point",
+      "source_ids": [
+        "nasa"
+      ],
+      "text": "So the Sun rises in the west there."
+    },
+    {
+      "evidence": "NASA: sunrise to sunset would take 117 Earth days on Venus.",
+      "kind": "fact",
+      "pose": "think",
+      "source_ids": [
+        "nasa"
+      ],
+      "spoken": "Sunrise to sunset takes [a hundred and seventeen] Earth days.",
+      "text": "Sunrise to sunset takes 117 Earth days."
+    },
+    {
+      "kind": "framing",
+      "pose": "main",
+      "source_ids": [],
+      "text": "That is the catch behind the headline."
+    },
+    {
+      "kind": "framing",
+      "pill": {
+        "source_ids": [],
+        "text": "SLOW SPIN"
+      },
+      "pose": "celebrate",
+      "source_ids": [],
+      "text": "The spin is slow. The year is shorter."
+    }
+  ],
+  "schema_version": 1,
+  "sources": [
+    {
+      "accessed_at": "2026-12-13",
+      "id": "nasa",
+      "published_at": null,
+      "publisher": "NASA Science",
+      "tier": "primary",
+      "title": "Venus: Facts",
+      "url": "https://science.nasa.gov/venus/facts/"
+    },
+    {
+      "accessed_at": "2026-12-13",
+      "id": "nhm",
+      "published_at": null,
+      "publisher": "Natural History Museum",
+      "tier": "secondary",
+      "title": "Planet Venus",
+      "url": "https://www.nhm.ac.uk/discover/planet-venus.html"
+    }
+  ],
+  "tags": [
+    "venus",
+    "space facts",
+    "astronomy"
+  ],
+  "title": "A Day on Venus Outlasts Its Year",
+  "topic": "A day on Venus is longer than its year"
+}
