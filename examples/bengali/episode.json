@@ -1,0 +1,27 @@
+{
+  "date_window": "evergreen demo",
+  "end_card_line": "কোড দিয়ে বানানো",
+  "hashtags": ["Shorts", "Bangla", "OpenSource"],
+  "lines": [
+    {"kind": "framing", "pill": {"source_ids": ["repo"], "text": "শূন্য টাকা ফি"}, "pose": "main", "source_ids": ["repo"],
+     "text": "এই ভিডিওটা কোড দিয়ে বানানো, কোনো এডিটর ছাড়াই।"},
+    {"kind": "framing", "pill": {"source_ids": [], "text": "বাংলা ক্যাপশন"}, "pose": "point", "source_ids": [],
+     "text": "যুক্তাক্ষরসহ বাংলা ক্যাপশন ঠিকঠাক বসে।"},
+    {"kind": "framing", "pill": {"source_ids": [], "text": "ওয়াটারমার্ক নেই"}, "pose": "think", "source_ids": [],
+     "text": "কোনো ওয়াটারমার্ক নেই, কোনো সাবস্ক্রিপশন নেই।"},
+    {"kind": "framing", "pill": {"source_ids": [], "text": "নিজের কণ্ঠ"}, "pose": "main", "source_ids": [],
+     "text": "নিজের রেকর্ড করা কণ্ঠ দিলেই ক্যাপশন মিলে যাবে।"},
+    {"kind": "framing", "pill": {"source_ids": [], "text": "এক ফোল্ডার"}, "pose": "celebrate", "source_ids": [],
+     "text": "একটা ফোল্ডার, প্রতিদিন নতুন ভিডিও। এটাই স্টুডিও।"}
+  ],
+  "schema_version": 1,
+  "sources": [
+    {"accessed_at": "2026-12-17", "id": "repo", "published_at": "2026-12-17",
+     "publisher": "faceless-shorts-skill maintainers", "tier": "primary",
+     "title": "faceless-shorts-skill repository",
+     "url": "https://github.com/developeraman146-crypto/faceless-shorts-skill"}
+  ],
+  "tags": ["bangla shorts", "bengali captions", "open source"],
+  "title": "কোড দিয়ে বাংলা Shorts, শূন্য টাকায়",
+  "topic": "Bengali caption demo rendered locally"
+}
