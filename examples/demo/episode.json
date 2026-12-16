@@ -1,0 +1,117 @@
+{
+  "date_window": "evergreen demo",
+  "end_card_line": "Rendered locally by Python",
+  "hashtags": [
+    "Shorts",
+    "Python",
+    "OpenSource"
+  ],
+  "lines": [
+    {
+      "evidence": "The render runs locally with Python, Pillow and ffmpeg; no software or API fee is charged by this repository.",
+      "kind": "framing",
+      "pill": {
+        "source_ids": [
+          "repo"
+        ],
+        "text": "$0 FEES"
+      },
+      "pose": "main",
+      "source_ids": [
+        "repo"
+      ],
+      "text": "This news Short cost zero dollars in software and API fees.",
+      "spoken": "This news Short cost zero dollars in software and [A P I] fees."
+    },
+    {
+      "kind": "framing",
+      "pill": {
+        "source_ids": [],
+        "text": "LOCAL RENDER"
+      },
+      "pose": "point",
+      "source_ids": [],
+      "text": "No cloud voice. No stock footage. No editor timeline."
+    },
+    {
+      "kind": "framing",
+      "pill": {
+        "source_ids": [],
+        "text": "SOURCES REQUIRED"
+      },
+      "pose": "think",
+      "source_ids": [],
+      "text": "One topic went in. A source-backed script came out."
+    },
+    {
+      "kind": "framing",
+      "pill": {
+        "source_ids": [],
+        "text": "KOKORO VOICE"
+      },
+      "pose": "main",
+      "source_ids": [],
+      "text": "A free local voice read it, word by word."
+    },
+    {
+      "kind": "framing",
+      "pill": {
+        "source_ids": [],
+        "text": "WORD TIMINGS"
+      },
+      "pose": "point",
+      "source_ids": [],
+      "text": "Captions were timed to the voice, not guessed."
+    },
+    {
+      "kind": "framing",
+      "pill": {
+        "source_ids": [],
+        "text": "PIL + FFMPEG"
+      },
+      "pose": "main",
+      "source_ids": [],
+      "text": "The character, pills and end card were drawn by Python."
+    },
+    {
+      "kind": "framing",
+      "pill": {
+        "source_ids": [],
+        "text": "YOUR CHARACTER"
+      },
+      "pose": "celebrate",
+      "source_ids": [],
+      "text": "Change the character folder, and the channel becomes yours."
+    },
+    {
+      "kind": "framing",
+      "pill": {
+        "source_ids": [],
+        "text": "ONE FOLDER"
+      },
+      "pose": "main",
+      "source_ids": [],
+      "text": "Same folder. New topic tomorrow. That is the whole studio."
+    }
+  ],
+  "schema_version": 1,
+  "sources": [
+    {
+      "accessed_at": "2026-12-13",
+      "id": "repo",
+      "published_at": "2026-12-13",
+      "publisher": "faceless-shorts-skill maintainers",
+      "tier": "primary",
+      "title": "faceless-shorts-skill repository",
+      "url": "https://github.com/developeraman146-crypto/faceless-shorts-skill"
+    }
+  ],
+  "tags": [
+    "faceless news shorts",
+    "python",
+    "open source",
+    "claude code"
+  ],
+  "title": "This Short Cost $0 in Software and API Fees",
+  "topic": "This repository itself: a faceless news Short rendered locally"
+}
