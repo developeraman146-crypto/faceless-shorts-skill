@@ -1,0 +1,22 @@
+name: Render looks wrong
+description: The MP4 rendered, but a frame looks wrong
+labels: [render]
+body:
+  - type: textarea
+    id: frame
+    attributes:
+      label: Frame screenshot and timestamp
+      description: Attach a screenshot of the wrong frame and say at what second it appears.
+    validations:
+      required: true
+  - type: input
+    id: pose
+    attributes:
+      label: Pose used on that line
+      placeholder: main / point / think / celebrate / your own
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it look like?

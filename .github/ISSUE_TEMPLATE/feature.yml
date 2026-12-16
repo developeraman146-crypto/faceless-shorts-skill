@@ -1,0 +1,18 @@
+name: Feature request
+description: Something the pack should do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: episode
+    attributes:
+      label: What episode were you trying to make?
+      description: Start from the episode, not the feature. What were you making when you hit the wall?
+    validations:
+      required: true
+  - type: checkboxes
+    id: not-in-v1
+    attributes:
+      label: Scope check
+      options:
+        - label: I checked the not-in-v1 list
+          required: true
