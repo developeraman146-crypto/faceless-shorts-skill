@@ -1,0 +1,16 @@
+# Pinned set verified to resolve on Python 3.10 and 3.13 (wheel tags
+# checked on PyPI) and installed/tested on Python 3.12. Transitive
+# pins cover the known breakage classes: onnxruntime/numpy/av dropped
+# old Pythons in newer releases, so these versions keep 3.10-3.13.
+Pillow==11.0.0
+kokoro-onnx==0.6.1
+faster-whisper==1.2.1
+onnxruntime==1.23.2
+numpy==2.2.6
+ctranslate2==4.9.3
+av==15.1.0
+tokenizers==0.23.3
+huggingface-hub==2.7.0
+phonemizer==3.6.0
+espeakng-loader==0.2.4
+tqdm==4.70.1

@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "date_window": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "end_card_line": {
+      "type": "string"
+    },
+    "hashtags": {
+      "description": "Hashtags WITHOUT the # character; metadata adds it.",
+      "items": {
+        "not": {
+          "pattern": "^#"
+        },
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "lines": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence": {
+            "type": "string"
+          },
+          "kind": {
+            "default": "fact",
+            "enum": [
+              "fact",
+              "framing",
+              "attributed"
+            ]
+          },
+          "pill": {
+            "additionalProperties": false,
+            "properties": {
+              "source_ids": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "text": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "text"
+            ],
+            "type": "object"
+          },
+          "placement": {
+            "default": "hero",
+            "enum": [
+              "hero",
+              "side"
+            ]
+          },
+          "pose": {
+            "default": "main",
+            "type": "string"
+          },
+          "source_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "spoken": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "text": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "sources": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "accessed_at": {
+            "format": "date",
+            "type": "string"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "published_at": {
+            "description": "ISO date, or null when the page shows no date. Never invent one.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publisher": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "tier": {
+            "enum": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "title": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "url": {
+            "pattern": "^https?://",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "publisher",
+          "url",
+          "published_at",
+          "accessed_at",
+          "tier"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "title": {
+      "maxLength": 60,
+      "minLength": 1,
+      "type": "string"
+    },
+    "topic": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "topic",
+    "date_window",
+    "title",
+    "lines",
+    "sources"
+  ],
+  "title": "faceless-shorts-skill episode",
+  "type": "object"
+}

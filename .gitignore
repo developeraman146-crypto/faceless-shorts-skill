@@ -1,0 +1,8 @@
+.venv/
+out/
+models/
+__pycache__/
+*.pyc
+.tmp-*
+
+LAUNCH.md
