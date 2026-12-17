@@ -26,8 +26,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
-      # Pillow only: Session B tests mock Kokoro/Whisper; CI never
-      # downloads the ~256 MiB models or installs voice deps.
+      # Pillow only for Python deps: Session B tests mock Kokoro/Whisper;
+      # CI never downloads the ~256 MiB models or installs voice deps.
+      # ffmpeg IS required: 7 manifest tests reach probe_duration()
+      # (ffprobe) through make.stage_hash despite mocking preflight.
+      - name: Install ffmpeg (Ubuntu)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install ffmpeg (macOS)
+        if: runner.os == 'macOS'
+        run: brew install ffmpeg
+      - name: Install ffmpeg (Windows)
+        if: runner.os == 'Windows'
+        run: choco install ffmpeg -y
       - name: Install Pillow
         run: python -m pip install Pillow==11.0.0
       - name: Run tests
